@@ -1,6 +1,6 @@
 module github.com/gouef/validator
 
-go 1.23.4
+go 1.25.0
 
 replace github.com/gouef/validator/constraints => ./constraints
 
@@ -8,7 +8,7 @@ require (
 	github.com/gouef/country v1.0.0
 	github.com/gouef/currency v1.0.0
 	github.com/stretchr/testify v1.10.0
-	golang.org/x/text v0.21.0
+	golang.org/x/text v0.39.0
 )
 
 require (
